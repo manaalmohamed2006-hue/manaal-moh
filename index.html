@@ -23,8 +23,8 @@
             text-align: center;
         }
         .profile-img {
-            width: 130px;
-            height: 130px;
+            width: 140px;
+            height: 140px;
             border-radius: 50%;
             border: 5px solid #667eea;
             object-fit: cover;
@@ -32,28 +32,42 @@
         }
         h1 { margin: 10px 0; font-size: 26px; color: #333; }
         p { color: #666; font-size: 16px; line-height: 1.5; }
+        .btn-group {
+            margin-top: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
         .btn {
             display: block;
-            margin-top: 25px;
             padding: 12px;
-            background: #007bff;
-            color: white;
             text-decoration: none;
             border-radius: 30px;
             font-weight: bold;
             transition: 0.3s;
         }
-        .btn:hover { background: #0056b3; }
+        .btn-github {
+            background: #007bff;
+            color: white;
+        }
+        .btn-whatsapp {
+            background: #25D366;
+            color: white;
+        }
+        .btn:hover { opacity: 0.8; }
     </style>
 </head>
 <body>
-
     <div class="profile-card">
         <img src="jj.jpg" alt="Manaal Mohamed" class="profile-img">
         <h1>Manaal Mohamed</h1>
         <p>Software Student | Technology Enthusiast<br>📍 Hargeisa, Somaliland</p>
-        <a href="https://github.com/manaalmoh47" class="btn">View My GitHub</a>
+        
+        <div class="btn-group">
+            <a href="https://github.com/manaalmoh47" class="btn btn-github">View My GitHub</a>
+            
+            <a href="https://wa.me/252XXXXXXXXX?text=Asc%20Manaal,%20boggaaga%20ayaan%20soo%20eegay!" class="btn btn-whatsapp">Contact via WhatsApp</a>
+        </div>
     </div>
-
 </body>
 </html>
